@@ -32,6 +32,7 @@
 #include "Instruction.h"
 #include "dynC.h"
 #include "snippetGen.h"
+#include "dyn_regs.h"
 
 // capstone includes
 #include <inttypes.h>
